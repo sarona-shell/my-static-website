@@ -1,0 +1,20 @@
+# Local .terraform directories (contains heavy binaries)
+.terraform/
+
+# .tfstate files (contains your architecture state and potentially secrets!)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*._override.tf
+*._override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc

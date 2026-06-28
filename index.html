@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:linear-gradient(45deg,#2563eb,#9333ea,#06b6d4,#2563eb);
+    background-size:400% 400%;
+    animation:gradientMove 12s ease infinite;
+    z-index:-2;
+    opacity:.15;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(0,0,0,.25);
+    position:sticky;
+    top:0;
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:90vh;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:550px;
+    animation:slideLeft 1s ease;
+}
+
+.hero-text h1{
+    font-size:55px;
+}
+
+.hero-text span{
+    color:#38bdf8;
+}
+
+.hero-text p{
+    margin:20px 0;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#38bdf8;
+    color:#000;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.hero-image{
+    animation:slideRight 1.2s ease;
+}
+
+.hero-image img{
+    width:320px;
+    border-radius:50%;
+    border:6px solid #38bdf8;
+    transition:.5s;
+}
+
+.hero-image img:hover{
+    transform:scale(1.05) rotate(3deg);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.4s;
+    animation:fadeUp 1s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(56,189,248,.5);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.skill{
+    padding:12px 20px;
+    background:#38bdf8;
+    color:#000;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:scale(1.1);
+}
+
+.review{
+    background:#1e293b;
+    padding:25px;
+    border-left:5px solid #38bdf8;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+    margin-top:50px;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@media(max-width:768px){
+
+.hero{
+    text-align:center;
+    justify-content:center;
+}
+
+.hero-image{
+    margin-top:40px;
+}
+
+.hero-text h1{
+    font-size:42px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">John.</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Hello, I'm <span>John</span></h1>
+
+<p>
+A passionate Full Stack Developer who enjoys building modern,
+responsive websites and scalable web applications.
+I love creating clean user experiences with elegant code.
+</p>
+
+<a href="#projects" class="btn">View My Work</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://my-bucket-sarona1996.s3.eu-central-1.amazonaws.com/profile.jpg" alt="John">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+
+I'm John, a software developer with experience in frontend and backend
+development. I specialize in building fast, responsive, and user-friendly
+applications using modern technologies.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+<div class="skill">Node.js</div>
+<div class="skill">Python</div>
+<div class="skill">AWS</div>
+<div class="skill">Git</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Featured Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<br>
+
+<p>
+Designed a modern responsive portfolio website with smooth animations,
+interactive UI, and mobile-first design.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>E-Commerce Platform</h3>
+
+<br>
+
+<p>
+Developed a complete shopping application with authentication,
+payment integration, product search, and admin dashboard.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Task Management App</h3>
+
+<br>
+
+<p>
+Built a cloud-based task manager supporting collaboration,
+notifications, and real-time updates.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Weather Dashboard</h3>
+
+<br>
+
+<p>
+Created a weather application using REST APIs to display
+real-time forecasts and location-based weather information.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2>Client Reviews</h2>
+
+<div class="cards">
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p><br>
+"John exceeded our expectations. The website was delivered ahead of schedule and performs flawlessly."
+</p>
+<br>
+<b>- Sarah Mitchell</b>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p><br>
+"Professional, reliable, and highly skilled. Communication throughout the project was excellent."
+</p>
+<br>
+<b>- Michael Brown</b>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p><br>
+"Fantastic attention to detail. The final product looks amazing and works perfectly on every device."
+</p>
+<br>
+<b>- Emily Davis</b>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p><strong>Email:</strong> john@example.com</p>
+
+<br>
+
+<p><strong>Phone:</strong> +1 234 567 890</p>
+
+<br>
+
+<p><strong>Location:</strong> New York, USA</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 John | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
